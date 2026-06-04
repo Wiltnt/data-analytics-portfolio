@@ -1,0 +1,32 @@
+
+CUSTOMER INTELLIGENCE REPORT
+============================
+
+Total Customers: 793
+
+Top Revenue Customer:
+SM-20320
+Revenue: $25,043.05
+
+Top Profit Customer:
+TC-20980
+Profit: $8,981.32
+
+Least Profitable Customer:
+CS-12505
+Profit: $-6,626.39
+
+VIP Customers Contribution:
+Sales: 54.97%
+Profit: 65.47%
+
+Pareto Analysis:
+49.81% of customers generate 80% of sales
+
+KEY FINDINGS
+------------
+1. Revenue is concentrated among VIP customers.
+2. VIP customers generate most company profit.
+3. Customer CS-12505 represents a profitability risk.
+4. The dataset does not follow a strict 80/20 distribution.
+5. Customer retention strategies should focus on VIP segments.
